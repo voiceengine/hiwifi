@@ -4,7 +4,7 @@
 
 ---
 
-# claude
+# hiwifi
 
 ### このプロジェクトの本体である辞書 (/ 内)
 - kana-jisyo
